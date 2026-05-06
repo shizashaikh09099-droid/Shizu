@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Shizuu ❤️</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            text-align: center;
+            color: #333;
+            padding: 50px;
+            overflow: hidden;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            display: inline-block;
+            animation: fadeIn 2s ease;
+        }
+
+        h1 {
+            color: #ff4b5c;
+        }
+
+        button {
+            padding: 12px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .no {
+            background-color: #dc3545;
+            color: white;
+            position: absolute;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: scale(0.8);}
+            to {opacity: 1; transform: scale(1);}
+        }
+
+        .heart {
+            position: absolute;
+            color: red;
+            animation: float 5s linear infinite;
+        }
+
+        @keyframes float {
+            from {transform: translateY(100vh);}
+            to {transform: translateY(-10vh);}
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Hey Shizuu 💖</h1>
+    <p>From the moment I started talking to you...</p>
+    <p>Everything just felt different ✨</p>
+    <h2>Will you be mine forever? 💫</h2>
+
+    <button class="yes" onclick="yesClick()">Yes ❤️</button>
+    <button class="no" onmouseover="moveButton()">No 😅</button>
+</div>
+
+<script>
+function yesClick() {
+    alert("Shizuu, you just made me the happiest person ❤️");
+}
+
+function moveButton() {
+    const button = document.querySelector('.no');
+    button.style.top = Math.random() * window.innerHeight + 'px';
+    button.style.left = Math.random() * window.innerWidth + 'px';
+}
+
+// floating hearts
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}, 300);
+</script>
+
+</body>
+</html>>
+  
